@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1764027891 source:c:\users\marrie\desktop\aulas\programacaoestruturada\atividadeparametros\main.c
+	<stdio.h>
+	<string.h>
+	<locale.h>
+
